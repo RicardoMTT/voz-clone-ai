@@ -1,0 +1,21 @@
+# Audios de voz (no subir a git)
+voice_samples/
+
+# Python
+__pycache__/
+*.pyc
+outputs/
+.env
+
+# Java
+spring-boot-api/target/
+*.jar
+*.class
+
+# Docker
+.docker/
+
+# IDE
+.idea/
+.vscode/
+*.iml
