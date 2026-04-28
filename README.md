@@ -1,6 +1,6 @@
 # 🎙️ TTS Studio — Voz Clonada con XTTS v2
 
-Stack completo para convertir texto a voz usando tu propia voz clonada, 100% local y gratuito.
+Stack completo para convertir texto a voz entrenando el modelo con la voz que desees clonar, 100% local y gratuito.
 
 ```
 Frontend (puerto 3000)
